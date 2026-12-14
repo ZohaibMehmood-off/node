@@ -1,0 +1,17 @@
+{
+  "applications": [
+    {
+      "id": 1,
+      "company": "Google",
+      "role": "SWE",
+      
+      "status": "applied"
+    },
+    {
+      "id": 2,
+      "company": "Microsoft",
+      "role": "Frontend Engineer",
+      "status": "interview"
+    }
+  ]
+}
